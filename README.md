@@ -1,4 +1,6 @@
-# Strapi Project
+# strapi-prod
+
+Repository with a Strapi development environment using Docker Compose, making installation and setup easy.
 
 This project automates the creation of a Strapi project using Docker Compose with a custom entrypoint.
 
@@ -23,8 +25,8 @@ The domain is used to configure Vite's `allowedHosts` for the Strapi admin panel
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd strapi-test
+   git clone https://github.com/dspacheco132/strapi-prod.git
+   cd strapi-prod
    ```
 
 2. **Start the container**
@@ -55,7 +57,7 @@ The domain is used to configure Vite's `allowedHosts` for the Strapi admin panel
 ## 📁 Project Structure
 
 ```
-strapi-test/
+strapi-prod/
 ├── docker-compose.yml    # Docker configuration
 ├── entrypoint.sh         # Automation script
 ├── add-data.sh          # Script to add data
@@ -172,5 +174,3 @@ The script automatically answers the following questions:
 - **Docker**: Containerization
 - **Expect**: Interaction automation
 - **SQLite**: Default database
-
-
