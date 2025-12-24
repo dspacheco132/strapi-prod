@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "whitepaper_tests",
+  "info": {
+    "singularName": "whitepaper-test",
+    "pluralName": "whitepaper-tests",
+    "displayName": "Whitepaper Test",
+    "description": "Whitepapers for testing"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "pages": {
+      "type": "integer"
+    },
+    "type": {
+      "type": "string",
+      "default": "Whitepaper"
+    },
+    "file": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "files"
+      ]
+    }
+  }
+}
